@@ -57,7 +57,8 @@ To use this SDK in your project, you need to include it as a dependency. You can
 
 ```json
 // Example using Package Manager
-dependencies: {
+dependencies: 
+{
   "json-sdk": "1.0.0"
 }
 ```
@@ -84,3 +85,20 @@ console.log(response.data);
 ```
 
 > For more information on available endpoints and how to structure requests, refer to the [Endpoints](#endpoints) section.
+
+## Endpoints
+### Endpoint 1
+
+Description
+
+This endpoint allows you to...
+
+HTTP Method
+* GET: Retrieve data
+
+URL
+
+```bash
+GET /endpoint-1
+```
+

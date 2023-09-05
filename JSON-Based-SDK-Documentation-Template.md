@@ -93,12 +93,116 @@ Description
 
 This endpoint allows you to...
 
-HTTP Method
-* GET: Retrieve data
+#### HTTP Method
+* **GET**: Retrieve data
 
-URL
+#### URL
 
 ```bash
 GET /endpoint-1
 ```
+#### Parameters
+
+* Parameter 1
+* Parameter 2 
+
+#### Example Request 
+
+```javascript
+const response = await client.get('/endpoint-1');
+```
+
+#### Example Response 
+
+```json
+{
+  "key1": "value1",
+  "key2": "value2"
+}
+```
+
+### Endpoint 2
+
+(repeat ad hoc)...
+
+### Endpoint 3
+
+...
+
+## Request and Response Formats
+
+### Request Format
+
+When making requests to our API, ensure that...
+
+### Response Format
+
+Responses from our API are in JSON format...
+
+## Error Handling
+
+### HTTP Status Codes
+
+Our API may return the following HTTP status codes...
+
+### Error Response Format
+
+Error responses follow the JSON format...
+
+## Examples
+
+### Example 1: Retrieving Data
+
+```javascript
+const response = await client.get('/endpoint-1');
+```
+
+### Example 2: Sending Data
+
+```javascript
+const dataToSend = { key: 'value' };
+const response = await client.post('/endpoint-2', dataToSend);
+```
+
+### Example 3: Error Handling
+
+```javascript
+try {
+  const response = await client.get('/nonexistent-endpoint');
+} catch (error) {
+  console.error(error.message);
+}
+```
+
+## Best Practices
+
+### Optimizing Requests
+
+To optimize requests and reduce...
+
+### Security Considerations
+
+When using this SDK in production...
+
+## FAQs
+
+### Question 1
+
+Q: How do I obtain an API key?
+A: To obtain an API key, please...
+
+### Question 2
+
+...
+
+### Question 3
+
+...
+
+## Changelog
+
+| Date | Version | Change Notes | 
+| ----- | ----- | ------ |
+| 00/00/0000 | 1.0.0 | Initial release of the JSON SDK. |
+
 

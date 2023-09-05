@@ -10,5 +10,5 @@ I am a dedicated technical writer with a strong background in translating comple
 
 In this portfolio, you'll find a collection of my technical writing projects that highlight varied aspects of my ability to simplify complex ideas, provide step-by-step instructions, and establish consistency within a company or group. Each sample demonstrates my proficiency in various documentation styles and tools.
 
-- 
+- (Template): [JSON Based SDK Documentation Template](#JSON-Based-SDK-Documentation-Template)
 - (FAQ): [What is help.FCOS? What is a Knowledge Base?](https://help.fcos.com/en_US/faq/what-is-helpfcos-what-is-a-knowledge-base)

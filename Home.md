@@ -1,6 +1,6 @@
 # Welcome to my Portfolio Wiki!
 
-Hello and welcome! This is my technical writing portfolio, where I showcase my passion for clear, concise, and effective communication in the tech world. I am excited to share my skills, experience, and examples of my work with you.
+Hello and welcome! This is my technical writing portfolio, where I showcase my passion for clear, concise, and effective communication in the tech world. I am excited to share my skills, experience, and examples of my work with you. This portfolio is a constant work-in-progress and I will update it with new materials periodically.  
 
 ## About Me
 
